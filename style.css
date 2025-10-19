@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+  body{
+      font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  display: flex;
+  height: auto;
+ padding: 50px 0px;
+  width:100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-style: normal;
+  background: #e9e9e9;
+  color:#333333;
+  }
+  .box{
+    height: 660px;
+    width:480px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+  }
+  h1{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 500;
+    transform: translateY(20px);
+  }
+  p{
+    margin-top: 15px;
+    font-size: 15px;
+    text-align: center;
+  }
+  .box1{
+    display: flex;
+    justify-content: center;
+  }
+  .input{
+height: 45px;
+width:87%;
+border-radius: 50px;
+display: flex;
+justify-content: space-between;
+overflow: hidden;
+margin-top: 10px;
+  }
+  .input input{
+    width:77%;
+    border:none;
+  background: #e9e9e9;
+  outline: none;
+padding: 0px 15px;
+color:rgb(31, 30, 30);
+font-size: 16px;
+     font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  }
+  input::placeholder{
+     font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  }
+  .input button{
+    width:23%;
+    border:none;
+
+  }
+  button{
+     font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  background: rgb(31, 31, 31);
+  color:white;
+  cursor: pointer;
+  font-size: 15.5px;
+  }
+  body::-webkit-scrollbar{
+    display: none;
+  }
+  h2{
+    text-align: center;
+    margin-top: 30px;
+    font-weight: 500;
+    font-size: 25px;
+  }
+  span{
+    text-align: center;
+    display: inline-block;
+  }
+  .box3{
+    display: flex;
+    justify-content: center;
+  }
+  h3{
+    text-align: center;
+    font-size: 55px;
+    margin-top: 20px;
+    font-weight: 600;
+  }
+  img{
+    height: 70px;
+    width:70px;
+  }
+  .box4{
+    display: flex;
+    gap:20px;
+    justify-content: center;
+    margin-top: 20px;
+    align-items: center;
+  }
+  h4{
+     text-align: center;
+    font-weight: 500;
+    font-size: 20px;
+  }
+  .box5{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 50px;
+    margin-top: 40px;
+  }
+  .box5 h2{
+    font-size: 20px;
+    margin: 0;
+  }
+  .o1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  h2.small{
+    font-size: 18px;
+  }
+  .box6{
+    margin-top: 20px;
+  }
+  .box7{
+    margin-top: 40px;
+  }
+
+  @media (max-width: 768px) {
+  .box {
+    width: 90%;
+    height: auto;
+    padding: 20px 0;
+  }
+  h1 {
+    font-size: 22px;
+  }
+  h3 {
+    font-size: 45px;
+  }
+  img {
+    height: 60px;
+    width: 60px;
+  }
+  .box5 {
+    padding: 0 30px;
+  }
+  .input input {
+    font-size: 14px;
+  }
+  button {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 0;
+  }
+  .box {
+    width: 95%;
+    height: auto;
+  }
+  h1 {
+    font-size: 20px;
+  }
+  p {
+    font-size: 14px;
+  }
+  h3 {
+    font-size: 35px;
+  }
+  img {
+    height: 50px;
+    width: 50px;
+  }
+  .box4 {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .box5 {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+  }
+  .input {
+    width: 90%;
+  }
+  .input input {
+    width: 70%;
+    font-size: 13px;
+  }
+  .input button {
+    width: 30%;
+  }
+  button {
+    font-size: 13px;
+  }
+  h4 {
+    font-size: 18px;
+  }
+}
